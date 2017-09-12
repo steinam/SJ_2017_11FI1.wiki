@@ -7,9 +7,11 @@ Welcome to the SJ_2017_11FI1 wiki!
 * Themen für Workshops
 
   Im Rahmen des AWP-Unterrichts bereitet jeder Schüler einen Workshop vor und hält diesen vor seinen Mitschülern.
-  Ein Beispiel für einen Workshop finden Sie hier: 
+  Beispiele für einen Workshop finden Sie hier: 
 
-  https://www.youtube.com/watch?v=DIcpEg77gdE
+  - https://www.youtube.com/watch?v=DIcpEg77gdE
+
+  - https://www.youtube.com/watch?v=YTLpUjdHdbI
 
 
   Folgende Rahmenbedingungen sind gegeben:
