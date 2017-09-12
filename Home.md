@@ -21,6 +21,9 @@ Welcome to the SJ_2017_11FI1 wiki!
   - Themen:
     - Unit-Testing anhand  eines bekannten Unit-Test-Frameworks in einer bekannten Programmiersprache (.net, java, python, php, ...)
     - Arbeiten mit einem Versionsverwaltungssystem (vorzugsweise git)
-    - Build-Tools (msbuild, ant, ....)
-    - Arbeit mit einem CI-Server (jenkins, tfs  
+    - Build-Tool 1 (msbuild)
+    - Build-Tool 2 (ant, makefile, ....)
+    - Arbeit mit einem CI-Server (jenkins, tfs, ... )
+    - Trigger, StoredProcedures, Functions in relationalen Datenbanken anhand eines zusammenhängenden Beispiels
+    - 
 
