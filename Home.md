@@ -4,10 +4,12 @@ Welcome to the SJ_2017_11FI1 wiki!
 
 * [Arbeitsblatt Vorgehensmodelle](https://github.com/steinam/SJ_2017_11FI1/blob/master/woche_1/vorgehensmodelle_schueler.odt)
 
-* Themen für Tutorials
+* Themen für Workshops
 
-  Im Rahmen des AWP-Unterrichts bereitet jeder Schüler ein Tutorial vor und hält dieses vor seinen Mitschülern.
-  Ein Beispiel für ein Tutorial finden Sie hier: 
+  Im Rahmen des AWP-Unterrichts bereitet jeder Schüler einen Workshop vor und hält diesen vor seinen Mitschülern.
+  Ein Beispiel für einen Workshop finden Sie hier: 
+
+  https://www.youtube.com/watch?v=DIcpEg77gdE
 
 
   Folgende Rahmenbedingungen sind gegeben:
