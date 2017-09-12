@@ -4,4 +4,5 @@ Welcome to the SJ_2017_11FI1 wiki!
 
 * Arbeitsblatt Vorgehensmodelle
 
-[a link](https://github.com/user/repo/blob/branch/other_file.md)
+[a Arbeitsblatt](https://github.com/steinam/SJ_2017_11FI1/woche_1/vorgehensmodelle_schueler.odt)
+
