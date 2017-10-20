@@ -14,6 +14,10 @@ Welcome to the SJ_2017_11FI1 wiki!
   - https://www.youtube.com/watch?v=YTLpUjdHdbI
 
 
+
+
+
+
   Folgende Rahmenbedingungen sind gegeben:
   - Kein passiver Vortrag, die Schüler sollen das Tutorial aktiv am PC mitarbeiten
   - Zeitumfang: 3 Schulstunden
@@ -26,4 +30,15 @@ Welcome to the SJ_2017_11FI1 wiki!
     - Arbeit mit einem CI-Server (jenkins, tfs, ... )
     - Trigger, StoredProcedures, Functions in relationalen Datenbanken anhand eines zusammenhängenden Beispiels
     - 
+
+
+Martin: Github
+Maier: Git
+Sohns: CodedUI
+Käß: Triggr / StoredProcedures
+Meyer: 
+Kühlwein: ant
+Frei:  Metriktools in python; man sollte das evetl. in einen jenkisn integrieren könen virtualenv  / 
+
+Rott:
 
